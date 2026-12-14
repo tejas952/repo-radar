@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repo Radar — GitHub Repository Explorer</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Repo<span>Radar</span></h1>
+    <p class="sub">Discover repositories, filter by language, sort by what matters.</p>
+  </header>
+  <form id="search" class="search">
+    <input id="query" placeholder="Search repositories, e.g. typescript dashboard" value="javascript portfolio" required>
+    <select id="language"><option value="">Any language</option><option>JavaScript</option><option>TypeScript</option><option>Python</option><option>Go</option><option>Rust</option><option>HTML</option><option>CSS</option></select>
+    <select id="sort"><option value="stars">Stars</option><option value="updated">Recently updated</option><option value="forks">Forks</option></select>
+    <button class="btn" type="submit">Search</button>
+  </form>
+  <details class="token">
+    <summary>Optional: add a GitHub token for higher rate limits</summary>
+    <p>Stored only in this browser. Public search works without one (10 requests/minute).</p>
+    <div class="row"><input id="token" type="password" placeholder="github_pat_..." autocomplete="off"><button class="btn ghost" id="save-token">Save</button><button class="btn ghost" id="clear-token">Clear</button></div>
+  </details>
+  <div id="status" class="status"></div>
+  <div id="results" class="results"></div>
+  <div class="pager">
+    <button class="btn ghost" id="prev">← Previous</button>
+    <span id="page-info"></span>
+    <button class="btn ghost" id="next">Next →</button>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

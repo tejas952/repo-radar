@@ -1,0 +1,30 @@
+:root{--bg:#0d1117;--card:#161b22;--text:#e6edf3;--muted:#8b949e;--accent:#58a6ff;--line:#30363d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:34px 18px 60px}
+h1{font-size:2.3rem;margin:0;letter-spacing:-1px}
+h1 span{color:var(--accent)}
+.sub{color:var(--muted);margin:6px 0 22px}
+.search,.row{display:grid;grid-template-columns:1fr 170px 170px auto;gap:8px}
+select,input,button{font:inherit}
+input,select{width:100%;background:#0c1219;border:1px solid var(--line);border-radius:10px;padding:11px 12px;color:var(--text);font-size:.9rem}
+input:focus,select:focus{outline:none;border-color:var(--accent)}
+.btn{background:var(--accent);color:#06182b;border:none;border-radius:10px;padding:11px 18px;font-weight:700;cursor:pointer;white-space:nowrap}
+.btn.ghost{background:#21262d;color:var(--text);font-weight:500;border:1px solid var(--line)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.token{margin:18px 0;color:var(--muted);font-size:.85rem;border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.token summary{cursor:pointer;color:var(--text)}
+.token .row{grid-template-columns:1fr auto auto;margin-top:10px}
+.status{color:var(--muted);font-size:.9rem;margin:16px 0}
+.results{display:grid;gap:12px}
+.repo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.repo h2{margin:0 0 6px;font-size:1.05rem}
+.repo h2 a{color:var(--accent);text-decoration:none}
+.repo h2 a:hover{text-decoration:underline}
+.repo p{margin:0 0 14px;color:var(--muted);font-size:.9rem}
+.meta{display:flex;gap:16px;flex-wrap:wrap;font-size:.8rem;color:var(--muted)}
+.lang{color:#d2a8ff}
+.topics{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.topic{background:#1f2b3a;color:#79c0ff;border-radius:999px;padding:3px 9px;font-size:.72rem}
+.pager{display:flex;justify-content:center;align-items:center;gap:18px;margin-top:24px;color:var(--muted);font-size:.9rem}
+@media(max-width:700px){.search,.row{grid-template-columns:1fr}}
